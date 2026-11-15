@@ -313,6 +313,4 @@ Not very. A tap takes 1 to 3 seconds, and the AI assistant takes a few seconds p
 
 Ghosthand is an independent project and is not affiliated with or endorsed by Apple Inc. iPhone, AirPlay and AssistiveTouch are trademarks of Apple Inc. Use it only on devices you own or have permission to control.
 
-## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=orange0730/Ghosthand&type=Date)](https://star-history.com/#orange0730/Ghosthand&Date)
